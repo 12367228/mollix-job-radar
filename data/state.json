@@ -4883,6 +4883,14 @@
       "source_id": "12955",
       "status": "seen"
     },
+    "049b558ad6135901d1b7a892d62ec078c423a6e67553a7d7906b0649a21f5dbf": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17088",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17088",
+      "status": "seen"
+    },
     "04cdc180245031df56680cd0fc257444245e26855aa7edf55e6a297a85d6c9b9": {
       "first_seen_at": "2026-11-07T14:13:32.753593+00:00",
       "normalized_url": "https://fl.ru/projects/5528351",
@@ -6715,6 +6723,14 @@
       "source_id": "freelancetaverna_3991",
       "status": "seen"
     },
+    "1d0e79962dbb03b5b4a2003750523d8d1bff125ef435eb0bd01908df88c8bbbc": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17119",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17119",
+      "status": "seen"
+    },
     "1d0f3c9c00873181b66cf6d149c8b19974e971440e4cbf2a582479aabd649a5e": {
       "first_seen_at": "2026-11-05T21:24:48.005110+00:00",
       "normalized_url": "https://freelance.ru/task/view/14105",
@@ -6761,6 +6777,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "11086",
+      "status": "seen"
+    },
+    "1d71041bdc7f5b26edfc4626cf4a16aede24f6f83fbeeab09eced7909dd60bd9": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/16095",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "16095",
       "status": "seen"
     },
     "1d752f0f6730cf70f379e522262ebe1d3d77140b022601ffa0f6062ba61d358d": {
@@ -7091,6 +7115,14 @@
       "source_id": "11651",
       "status": "seen"
     },
+    "212c85d694416d7ad361eea833799bf51e86ede9c9fc59c0246ebca353121e36": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17083",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17083",
+      "status": "seen"
+    },
     "217f055e6cdb614decee3b3bbfca060a04e944bca870ef17748ee1a194a19e65": {
       "first_seen_at": "2026-11-20T13:19:55.303758+00:00",
       "normalized_url": "https://fl.ru/projects/5529898",
@@ -7257,6 +7289,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "11196",
+      "status": "seen"
+    },
+    "2429db3dd4e9518fd718575b88f89dc60b289b9fca2a23b6d5d9bd6a23627e30": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17064",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17064",
       "status": "seen"
     },
     "245ef70e3f9c6d8922bf4d8cbc0134c2bc1471196e5e0091f5c7e8b552b957a4": {
@@ -8489,6 +8529,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "16217",
+      "status": "seen"
+    },
+    "344fd5c91e4f37b0967a929eb6dc81807e3b2a413d544e9392e1ab796509691e": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17078",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17078",
       "status": "seen"
     },
     "3469481ab0e23542c7f0cc977d515183f59b8a1b8cc0c707cbbbc5c6d5ef7f7d": {
@@ -11659,6 +11707,14 @@
       "source_id": "5522707",
       "status": "seen"
     },
+    "5cfc310a1faaaf6bb30adb31987c5bedeeee96a590a16d3c345f2380eef11fb2": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17101",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17101",
+      "status": "seen"
+    },
     "5d3a00937e3c707b894279a9a5b18c0dbc273e32bfaa286ae91ef9dcfd6cca25": {
       "first_seen_at": "2026-11-22T17:55:06.489102+00:00",
       "normalized_url": "https://fl.ru/projects/5530141",
@@ -12161,6 +12217,14 @@
       "sent_at": null,
       "source": "fl_ru",
       "source_id": "5527482",
+      "status": "seen"
+    },
+    "63e8ca0f344323d9a397c13e8136ce58595ce83d637d750223a35eeb46a9725a": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17104",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17104",
       "status": "seen"
     },
     "642a7d9ace16f2c96b3c8f4bf48e34005c6a29fdb702ce4cf7ab1ad420102322": {
@@ -13283,6 +13347,14 @@
       "source_id": "5525997",
       "status": "seen"
     },
+    "726f5b6f80d9abed07ea0d3a622a3f6566c2b7ab91461351adb4690f5ce1acf5": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17129",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17129",
+      "status": "seen"
+    },
     "72710eb437baaf5fb08d7a2afc417f872b94b1edd2c56212036a72407de8cd71": {
       "first_seen_at": "2026-09-29T06:16:00.455266+00:00",
       "normalized_url": "https://fl.ru/projects/5523714",
@@ -13457,6 +13529,14 @@
       "sent_at": null,
       "source": "fl_ru",
       "source_id": "5528517",
+      "status": "seen"
+    },
+    "7546e05b5605d212256b7e5d4be6fecfbd01146990c58320dd45fe71fa094cf2": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17094",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17094",
       "status": "seen"
     },
     "7554655b53ae965c010471b02103987f7f6d9555111c2d97ded88ebd2649e142": {
@@ -14219,6 +14299,14 @@
       "source_id": "5523427",
       "status": "seen"
     },
+    "8061dc285792fe04d0c81eb72f2502c78017097d64583cd9b1e7ac5134ebd79a": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17106",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17106",
+      "status": "seen"
+    },
     "8083eaafd79f2eca94b0bbc7ac0791caeea71f34bce4c3c9c47fb35f3afe1475": {
       "first_seen_at": "2026-12-01T02:44:06.955805+00:00",
       "normalized_url": "https://freelance.ru/task/view/16829",
@@ -14739,6 +14827,14 @@
       "source_id": "5529215",
       "status": "seen"
     },
+    "877e1f81c9f15ee199577564d80bfa758bd7bb871ef31dd3bc02ab394213585b": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17126",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17126",
+      "status": "seen"
+    },
     "87b984937ae161bd309a30f633873a026698b5193d55903f2831d82a27f82d64": {
       "first_seen_at": "2026-10-14T17:58:29.902975+00:00",
       "normalized_url": "https://freelance.ru/task/view/12731",
@@ -14881,6 +14977,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "14072",
+      "status": "seen"
+    },
+    "8963a5785af03980683acaba7bbe851c31091bebe40f2413ff9b7ebd9d1b9154": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://t.me/freelancetaverna/4258",
+      "sent_at": null,
+      "source": "telegram_public",
+      "source_id": "freelancetaverna_4258",
       "status": "seen"
     },
     "89dc77bf7a90815a412e7286f50e1255db7852999a57c49ce15fee8292787281": {
@@ -18251,6 +18355,14 @@
       "source_id": "5522703",
       "status": "seen"
     },
+    "b4a3379d7723954984830cddcf333bb155aabad6e258560ad76faeff212f8c17": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17100",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17100",
+      "status": "seen"
+    },
     "b4d56b0e3f787624f527164d57775bb40b0c3d19abfa66c585d55477796d7180": {
       "first_seen_at": "2026-10-07T05:46:43.089988+00:00",
       "normalized_url": "https://fl.ru/projects/5524666",
@@ -19729,6 +19841,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "11364",
+      "status": "seen"
+    },
+    "c70167b887dc51dabc9b43535608c0f8e2fa82024716804388084b99586b8a09": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17089",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17089",
       "status": "seen"
     },
     "c75d6b14443e5ea4f84017404c6ab23a13ab71abb1f65c255d30b1312799ef70": {
@@ -21587,6 +21707,14 @@
       "source_id": "5527912",
       "status": "seen"
     },
+    "deb41553bb6cfb64aad75f3980815c2f9a4f509a7336229f3836c9a5f069a671": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17079",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17079",
+      "status": "seen"
+    },
     "dee5b91049afa406768d4f1748141b18231f480ea83a79ec12a18e405df805e0": {
       "first_seen_at": "2026-10-05T20:57:34.681704+00:00",
       "normalized_url": "https://freelance.ru/task/view/11990",
@@ -21865,6 +21993,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "16232",
+      "status": "seen"
+    },
+    "e217c43edddd6fce0fd832f0dd588f7f8368bf3076e763f4f07d8067df1bed12": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://t.me/freelancetaverna/4262",
+      "sent_at": null,
+      "source": "telegram_public",
+      "source_id": "freelancetaverna_4262",
       "status": "seen"
     },
     "e22f4e999040b5f03bfccdc9c78e451da574f2fa2735843b969fda7e5ae41af0": {
@@ -23625,6 +23761,14 @@
       "sent_at": null,
       "source": "fl_ru",
       "source_id": "5527828",
+      "status": "seen"
+    },
+    "fac5356fddbdb619468c52b5c27e8e5b1bc32fce2fc5151b54e152956594613d": {
+      "first_seen_at": "2026-12-03T18:06:10.214456+00:00",
+      "normalized_url": "https://freelance.ru/task/view/17103",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "17103",
       "status": "seen"
     },
     "fac5a045b9c714d75c9b598fcbd385f9c05a96c2c0ba966c96f426a67e728ca9": {
