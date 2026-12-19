@@ -23091,6 +23091,14 @@
       "source_id": "5528575",
       "status": "seen"
     },
+    "cc19e893916a92652d1ca9d9bcda823d9c8e64e895ab5ad8da0be685715e3c1d": {
+      "first_seen_at": "2026-12-19T09:03:15.610216+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18370",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18370",
+      "status": "seen"
+    },
     "cc246f053519a936dc3c935d220326b046579eb27c21a322e1759a33c1995331": {
       "first_seen_at": "2026-12-18T15:55:57.554994+00:00",
       "normalized_url": "https://freelance.ru/task/view/18316",
