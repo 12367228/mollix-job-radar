@@ -11971,6 +11971,14 @@
       "source_id": "5530476",
       "status": "seen"
     },
+    "522fe369d2d1428bbd5faef19687e72b3b2ca3aa91faf60ce0878cf5d765f7c7": {
+      "first_seen_at": "2026-12-20T00:54:38.460095+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18406",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18406",
+      "status": "seen"
+    },
     "5255ce7265a3ce8c6ec78b4259a2ada3049ffdae6dae9baf9528cf24ca688f92": {
       "first_seen_at": "2026-12-06T16:54:45.044219+00:00",
       "normalized_url": "https://fl.ru/projects/5531622",
