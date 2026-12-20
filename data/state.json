@@ -12603,6 +12603,14 @@
       "source_id": "freelancetaverna_4054",
       "status": "seen"
     },
+    "57864b4f34f88526cc6d0d64be499fba9ee8635f42301373dbbbaa26485d1633": {
+      "first_seen_at": "2026-12-20T20:35:35.371710+00:00",
+      "normalized_url": "https://fl.ru/projects/5533028",
+      "sent_at": null,
+      "source": "fl_ru",
+      "source_id": "5533028",
+      "status": "seen"
+    },
     "579f3c7c97e8dd89214c0b9f64fea853d63de1add4a9f395df476b455e504ca4": {
       "first_seen_at": "2026-10-12T16:57:22.345062+00:00",
       "normalized_url": "https://freelance.ru/task/view/12526",
