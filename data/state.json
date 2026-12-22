@@ -6179,6 +6179,14 @@
       "source_id": "freelancetaverna_3993",
       "status": "seen"
     },
+    "120a9f4de70ac4798983898726a573b328f1fb5c2a059d055c8289e0d6e378f7": {
+      "first_seen_at": "2026-12-22T22:11:20.707706+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18554",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18554",
+      "status": "seen"
+    },
     "120fd3ceb35be0dd34888e2b3a813a141eb8b79b47794e7ee6ce4cc40fabaec2": {
       "first_seen_at": "2026-09-30T07:27:45.301479+00:00",
       "normalized_url": "https://fl.ru/projects/5523862",
@@ -15249,6 +15257,14 @@
       "sent_at": null,
       "source": "fl_ru",
       "source_id": "5523812",
+      "status": "seen"
+    },
+    "741641f9083db7747eaf56ae164b8d70e6ede7b5c4675e14f9e3d00f124c9db9": {
+      "first_seen_at": "2026-12-22T22:11:20.707706+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18550",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18550",
       "status": "seen"
     },
     "7418b4bb1016246ef77e5502d68bb0768795160dc5dc2cb7121a7f6aa661f3b0": {
@@ -26915,6 +26931,14 @@
       "source_id": "5528296",
       "status": "seen"
     },
+    "ef77da79f174d0f82b4ae6f8ff6c2ccdc2988d3bf518e5dfcc248a881c615394": {
+      "first_seen_at": "2026-12-22T22:11:20.707706+00:00",
+      "normalized_url": "https://fl.ru/projects/5533230",
+      "sent_at": null,
+      "source": "fl_ru",
+      "source_id": "5533230",
+      "status": "seen"
+    },
     "efaf9be495ff59e36edbb13857a0e1065a8f519a9d3d2b2cd40d497f45431d42": {
       "first_seen_at": "2026-11-10T11:39:47.879671+00:00",
       "normalized_url": "https://fl.ru/projects/5528734",
@@ -28297,6 +28321,14 @@
       "sent_at": null,
       "source": "fl_ru",
       "source_id": "5524534",
+      "status": "seen"
+    },
+    "fe8d70af200d5175eddd63eaa90947f9333e783f0e5674aacbc48052212ffdcc": {
+      "first_seen_at": "2026-12-22T22:11:20.707706+00:00",
+      "normalized_url": "https://fl.ru/projects/5533228",
+      "sent_at": null,
+      "source": "fl_ru",
+      "source_id": "5533228",
       "status": "seen"
     },
     "fea12e1356428bbb0b0ed869eefa35c7586ce04b55c91fc854ae6345ea998487": {
