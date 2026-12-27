@@ -5483,6 +5483,14 @@
       "source_id": "5529375",
       "status": "seen"
     },
+    "09abaebaa4b15666c121d5133163c2ce95d6eede990ea5e1aec15166826195bb": {
+      "first_seen_at": "2026-12-27T15:44:29.802081+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18842",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18842",
+      "status": "seen"
+    },
     "09b9158479c1d26abe5a7f03642aeb0b27bd6bd4eda3ad05288c845641d68825": {
       "first_seen_at": "2026-10-21T15:53:38.010137+00:00",
       "normalized_url": "https://fl.ru/projects/5526191",
@@ -8155,6 +8163,14 @@
       "source_id": "5531737",
       "status": "seen"
     },
+    "25ad5dbe850568abb461ac3742c516996435a4698311a76862d651e2b2218e20": {
+      "first_seen_at": "2026-12-27T15:44:29.802081+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18858",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18858",
+      "status": "seen"
+    },
     "25cf8b725cfaf485670d10a8466a8ea93d6a20dfe86a3cf49dabffc78c182cd7": {
       "first_seen_at": "2026-09-30T07:27:45.301479+00:00",
       "normalized_url": "https://fl.ru/projects/5523864",
@@ -10337,6 +10353,14 @@
       "sent_at": null,
       "source": "freelance_ru",
       "source_id": "17783",
+      "status": "seen"
+    },
+    "3cca19a886e8ebce86d8ff4b5cff61b1d362d19df865440338a70e4ddfac7f31": {
+      "first_seen_at": "2026-12-27T15:44:29.802081+00:00",
+      "normalized_url": "https://t.me/freelancetaverna/4353",
+      "sent_at": null,
+      "source": "telegram_public",
+      "source_id": "freelancetaverna_4353",
       "status": "seen"
     },
     "3cd7b11cd352911d3685ffe8ef47d978048d30e36b2648978702c47cb16aaf2a": {
@@ -16945,6 +16969,14 @@
       "sent_at": null,
       "source": "telegram_public",
       "source_id": "freelancetaverna_3950",
+      "status": "seen"
+    },
+    "81f587bd786a1e449babcd093e532d94b3f2a5a9544969017c03af94041a4b7f": {
+      "first_seen_at": "2026-12-27T15:44:29.802081+00:00",
+      "normalized_url": "https://freelance.ru/task/view/18859",
+      "sent_at": null,
+      "source": "freelance_ru",
+      "source_id": "18859",
       "status": "seen"
     },
     "820b4c7a940f803925424455aea45c5880d38e910e0a2dfbdb3344cb763b7cb4": {
